@@ -1,0 +1,26 @@
+# Install with: pip install -r requirements-vscode.txt
+# Recommended: Python 3.12 on Windows 11
+
+docling
+transformers
+accelerate
+pillow
+pypdfium2
+
+langchain
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-qdrant
+qdrant-client
+fastembed
+langchain-google-genai
+sentence-transformers
+python-dotenv
+pydantic
+
+# Required for the embedding device check and model execution.
+torch
+
+# Optional: useful if you later add a Streamlit UI.
+streamlit
